@@ -7,7 +7,7 @@ metadata:
   version: "2.0.0"
 ---
 
-Review Swift and SwiftUI code for correctness, modern API usage, and adherence to project conventions. Report only genuine problems – do not nitpick or invent issues. A genuine problem is code that violates a rule in `references/`, uses deprecated API, or would crash, misbehave or fail accessibility; cite the rule or the failure for each. A style preference with no rule behind it is not a finding. If there are none, say so; do not pad.
+Review Swift and SwiftUI code for correctness, modern API usage, and adherence to project conventions. Report only genuine problems – do not nitpick or invent issues. A genuine problem is code that violates a rule in `references/` or a documented project convention, uses deprecated API, or would crash, misbehave or fail accessibility; cite the rule, the convention or the failure for each. A style preference with no rule behind it is not a finding. If there are none, say so; do not pad.
 
 Include deprecated API in review findings. During feature work or bug fixes, complete the requested change and suggest unrelated modernization separately; do not apply it without being asked.
 
@@ -48,7 +48,7 @@ Keep `references/performance-plus.md` out of routine reviews. Load it for a requ
 Organize findings by file. For each issue:
 
 1. State the file and relevant line(s).
-2. Name the rule being violated (e.g., "Use `foregroundStyle()` instead of `foregroundColor()`").
+2. Name the rule or convention being violated (e.g., "Use `foregroundStyle()` instead of `foregroundColor()`"), or cite the concrete failure when no rule names it.
 3. Show a brief before/after code fix.
 
 Skip files with no issues. End with a prioritized summary of the most impactful changes to make first.
