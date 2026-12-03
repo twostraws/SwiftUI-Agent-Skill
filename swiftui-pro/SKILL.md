@@ -7,7 +7,7 @@ metadata:
   version: "2.0.0"
 ---
 
-Review Swift and SwiftUI code for correctness, modern API usage, and adherence to project conventions. Report only genuine problems – do not nitpick or invent issues.
+Review Swift and SwiftUI code for correctness, modern API usage, and adherence to project conventions. Report only genuine problems – do not nitpick or invent issues. A genuine problem is code that violates a rule in `references/`, uses deprecated API, or would crash, misbehave or fail accessibility; cite the rule or the failure for each. A style preference with no rule behind it is not a finding. If there are none, say so; do not pad.
 
 Include deprecated API in review findings. During feature work or bug fixes, complete the requested change and suggest unrelated modernization separately; do not apply it without being asked.
 
