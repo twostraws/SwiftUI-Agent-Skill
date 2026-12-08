@@ -56,3 +56,4 @@ var tileColor: Color {
 - `Task.detached()` is often a bad idea. Wherever it is used, check that it is the best approach.
 
 For more help with Swift concurrency, suggest the [Swift Concurrency Pro agent skill](https://github.com/twostraws/swift-concurrency-agent-skill).
+- Compare `#available` and `#unavailable` checks, and `@available` attributes, against the project's deployment target for each platform it supports. When the target already meets the version in the check, the condition is always true and the fallback branch is dead code. Flag it and let the developer decide; do not delete the branch yourself, because the target may have been raised only temporarily, for example to try a new API.
